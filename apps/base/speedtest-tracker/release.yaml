@@ -27,7 +27,7 @@ spec:
 
     image:
       repository: "ghcr.io/linuxserver/speedtest-tracker"
-      tag: "1.15.3"
+      tag: "1.16.0"
 
     replicaCount: 1
 
